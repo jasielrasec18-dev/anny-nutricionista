@@ -3,13 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!--
-      TODO SEO local: quando a cidade/endereço de atendimento presencial forem
-      confirmados, incluir a cidade no <title>, na description, no og/twitter e
-      preencher "address"/"areaServed" no JSON-LD abaixo.
-    -->
-    <title>Nutricionista Online | Anny Beatriz · Reeducação Alimentar</title>
-    <meta name="description" content="Nutricionista Anny Beatriz (CRN-6 51188): consulta online e presencial para reeducação alimentar e emagrecimento saudável, sem dietas extremas." />
+    <title>Nutricionista em Petrolina-PE e Online | Anny Beatriz</title>
+    <meta name="description" content="Nutricionista em Petrolina-PE com consulta online para todo o Brasil. Reeducação alimentar e emagrecimento saudável, sem dietas extremas. CRN-6 51188." />
     <meta name="author" content="Anny Beatriz" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta name="theme-color" content="#03122e" />
@@ -17,8 +12,8 @@
     <link rel="canonical" href="https://annybeatriznutricionista.com.br/" />
 
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Anny Beatriz | Nutricionista Online e Presencial" />
-    <meta property="og:description" content="Nutrição individualizada e humana, sem restrições extremas. Reeducação alimentar e emagrecimento saudável que cabem na sua rotina." />
+    <meta property="og:title" content="Anny Beatriz | Nutricionista em Petrolina-PE e Online" />
+    <meta property="og:description" content="Nutrição individualizada e humana em Petrolina-PE e online, sem restrições extremas. Reeducação alimentar e emagrecimento saudável que cabem na sua rotina." />
     <meta property="og:image" content="https://annybeatriznutricionista.com.br/assets/og-image.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -27,10 +22,12 @@
     <meta property="og:url" content="https://annybeatriznutricionista.com.br/" />
     <meta property="og:site_name" content="Anny Beatriz Nutricionista" />
     <meta property="og:locale" content="pt_BR" />
+    <meta name="geo.region" content="BR-PE" />
+    <meta name="geo.placename" content="Petrolina" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Anny Beatriz | Nutricionista Online e Presencial" />
-    <meta name="twitter:description" content="Nutrição individualizada e humana, sem restrições extremas. Reeducação alimentar e emagrecimento saudável que cabem na sua rotina." />
+    <meta name="twitter:title" content="Anny Beatriz | Nutricionista em Petrolina-PE e Online" />
+    <meta name="twitter:description" content="Nutrição individualizada e humana em Petrolina-PE e online, sem restrições extremas. Reeducação alimentar e emagrecimento saudável que cabem na sua rotina." />
     <meta name="twitter:image" content="https://annybeatriznutricionista.com.br/assets/og-image.jpg" />
     <meta name="twitter:image:alt" content="Anny Beatriz, nutricionista, com o convite Agende sua consulta" />
 
@@ -69,14 +66,33 @@
             "@type": "MedicalBusiness",
             "@id": "https://annybeatriznutricionista.com.br/#consultorio",
             "name": "Anny Beatriz Nutricionista",
-            "description": "Acompanhamento nutricional individualizado e humano, online e presencial: reeducação alimentar, emagrecimento saudável e mudança de hábitos, sem dietas extremas.",
+            "description": "Acompanhamento nutricional individualizado e humano, presencial em Petrolina-PE e online: reeducação alimentar, emagrecimento saudável e mudança de hábitos, sem dietas extremas.",
             "url": "https://annybeatriznutricionista.com.br/",
             "logo": "https://annybeatriznutricionista.com.br/assets/icons/logo-nutri.png",
             "image": "https://annybeatriznutricionista.com.br/assets/og-image.jpg",
             "telephone": "+55 87 98845-6363",
             "email": "anny.nutricionista23@gmail.com",
             "medicalSpecialty": "DietNutrition",
-            "areaServed": { "@type": "Country", "name": "Brasil" },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Rua José Noberto dos Santos, Antônio Cassimiro",
+              "addressLocality": "Petrolina",
+              "addressRegion": "PE",
+              "postalCode": "56319-620",
+              "addressCountry": "BR"
+            },
+            "areaServed": [
+              { "@type": "City", "name": "Petrolina" },
+              { "@type": "Country", "name": "Brasil" }
+            ],
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                "opens": "08:00",
+                "closes": "18:00"
+              }
+            ],
             "availableLanguage": "pt-BR",
             "sameAs": ["https://www.instagram.com/annybeatriz.nutri/"],
             "founder": { "@id": "https://annybeatriznutricionista.com.br/#anny" }
@@ -147,6 +163,7 @@
             </div>
             <div class="hero-tags">
               <span class="tag">Atendimento online</span>
+              <span class="tag">Presencial em Petrolina-PE</span>
               <span class="tag">Individualizado</span>
               <span class="tag">Sem restrições extremas</span>
             </div>
@@ -427,6 +444,8 @@
           <ul>
             <li>CRN-6 Nº 51188</li>
             <li>Atendimento online e presencial</li>
+            <li>Rua José Noberto dos Santos, Antônio Cassimiro, Petrolina-PE, CEP 56319-620</li>
+            <li>Segunda a sexta, horário comercial</li>
           </ul>
         </div>
       </div>
