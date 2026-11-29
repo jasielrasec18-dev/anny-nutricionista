@@ -3,39 +3,90 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Anny Beatriz | Nutricionista</title>
-
-    <meta name="description" content="Nutrição individualizada e humana, sem restrições extremas. Atendimento com Anny Beatriz, nutricionista." />
-
-    <meta name="keywords" content="nutricionista, nutrição, alimentação saudável, reeducação alimentar, emagrecimento saudável, alimentação equilibrada, Anny Beatriz" />
-
+    <!--
+      TODO SEO local: quando a cidade/endereço de atendimento presencial forem
+      confirmados, incluir a cidade no <title>, na description, no og/twitter e
+      preencher "address"/"areaServed" no JSON-LD abaixo.
+    -->
+    <title>Nutricionista Online | Anny Beatriz · Reeducação Alimentar</title>
+    <meta name="description" content="Nutricionista Anny Beatriz (CRN-6 51188): consulta online e presencial para reeducação alimentar e emagrecimento saudável, sem dietas extremas." />
     <meta name="author" content="Anny Beatriz" />
-
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#03122e" />
 
     <link rel="canonical" href="https://annybeatriznutricionista.com.br/" />
 
     <meta property="og:type" content="website" />
-
-    <meta property="og:title" content="Anny Beatriz | Nutricionista" />
-
-    <meta property="og:description" content="Nutrição individualizada e humana, sem restrições extremas. Cuide da sua alimentação de forma leve e equilibrada." />
-
-    <meta property="og:image" content="https://annybeatriznutricionista.com.br/assets/og-image.png" />
-
+    <meta property="og:title" content="Anny Beatriz | Nutricionista Online e Presencial" />
+    <meta property="og:description" content="Nutrição individualizada e humana, sem restrições extremas. Reeducação alimentar e emagrecimento saudável que cabem na sua rotina." />
+    <meta property="og:image" content="https://annybeatriznutricionista.com.br/assets/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:alt" content="Anny Beatriz, nutricionista, com o convite Agende sua consulta" />
     <meta property="og:url" content="https://annybeatriznutricionista.com.br/" />
-
     <meta property="og:site_name" content="Anny Beatriz Nutricionista" />
-
     <meta property="og:locale" content="pt_BR" />
+
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Anny Beatriz | Nutricionista Online e Presencial" />
+    <meta name="twitter:description" content="Nutrição individualizada e humana, sem restrições extremas. Reeducação alimentar e emagrecimento saudável que cabem na sua rotina." />
+    <meta name="twitter:image" content="https://annybeatriznutricionista.com.br/assets/og-image.jpg" />
+    <meta name="twitter:image:alt" content="Anny Beatriz, nutricionista, com o convite Agende sua consulta" />
 
-    <meta name="twitter:title" content="Anny Beatriz | Nutricionista" />
-
-    <meta name="twitter:description" content="Nutrição individualizada e humana, sem restrições extremas. Cuide da sua alimentação de forma leve e equilibrada." />
-
-    <meta name="twitter:image" content="https://annybeatriznutricionista.com.br/assets/og-image.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://annybeatriznutricionista.com.br/#website",
+            "url": "https://annybeatriznutricionista.com.br/",
+            "name": "Anny Beatriz Nutricionista",
+            "inLanguage": "pt-BR"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://annybeatriznutricionista.com.br/#anny",
+            "name": "Anny Beatriz",
+            "jobTitle": "Nutricionista",
+            "url": "https://annybeatriznutricionista.com.br/",
+            "image": "https://annybeatriznutricionista.com.br/assets/images/anny-about.jpeg",
+            "sameAs": ["https://www.instagram.com/annybeatriz.nutri/"],
+            "knowsAbout": ["Reeducação alimentar", "Emagrecimento saudável", "Alimentação equilibrada", "Mudança de hábitos"],
+            "hasCredential": {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "Registro profissional",
+              "name": "CRN-6 nº 51188",
+              "recognizedBy": {
+                "@type": "Organization",
+                "name": "Conselho Regional de Nutricionistas da 6ª Região (CRN-6)"
+              }
+            },
+            "worksFor": { "@id": "https://annybeatriznutricionista.com.br/#consultorio" }
+          },
+          {
+            "@type": "MedicalBusiness",
+            "@id": "https://annybeatriznutricionista.com.br/#consultorio",
+            "name": "Anny Beatriz Nutricionista",
+            "description": "Acompanhamento nutricional individualizado e humano, online e presencial: reeducação alimentar, emagrecimento saudável e mudança de hábitos, sem dietas extremas.",
+            "url": "https://annybeatriznutricionista.com.br/",
+            "logo": "https://annybeatriznutricionista.com.br/assets/icons/logo-nutri.png",
+            "image": "https://annybeatriznutricionista.com.br/assets/og-image.jpg",
+            "telephone": "+55 87 98845-6363",
+            "email": "anny.nutricionista23@gmail.com",
+            "medicalSpecialty": "DietNutrition",
+            "areaServed": { "@type": "Country", "name": "Brasil" },
+            "availableLanguage": "pt-BR",
+            "sameAs": ["https://www.instagram.com/annybeatriz.nutri/"],
+            "founder": { "@id": "https://annybeatriznutricionista.com.br/#anny" }
+          }
+        ]
+      }
+    </script>
 
     <link rel="icon" type="image/png" href="./assets/icons/favicon.png" />
+    <link rel="apple-touch-icon" href="./assets/icons/favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -54,14 +105,17 @@
     <header id="site-header">
       <div class="container">
         <a href="#inicio" class="logo">
-          <img src="./assets/icons/logo-nutri.png" alt="Anny Beatriz Nutricionista" />
+          <picture>
+            <source srcset="./assets/icons/logo-nutri.webp" type="image/webp" />
+            <img src="./assets/icons/logo-nutri.png" alt="Anny Beatriz Nutricionista" width="110" height="73" />
+          </picture>
         </a>
 
         <nav id="site-nav">
           <ul>
             <li><a href="#inicio">Início</a></li>
             <li><a href="#sobre">Sobre mim</a></li>
-            <li><a href="#abordagem">Como posso ajudar</a></li>
+            <li><a href="#servicos">Como posso ajudar</a></li>
             <li><a href="#funciona">Atendimento</a></li>
             <li><a href="#contato">Contato</a></li>
           </ul>
@@ -102,7 +156,12 @@
             <div class="blob-decor"></div>
             <div class="blob-frame">
               <div class="portrait">
-                <img src="assets/images/anny-hero.jpeg" alt="Anny Beatriz, Nutricionista" />
+                <picture>
+                  <!-- No celular a foto do hero fica oculta (css): uma imagem vazia evita baixar a foto à toa -->
+                  <source media="(max-width: 760px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />
+                  <source srcset="assets/images/anny-hero.webp" type="image/webp" />
+                  <img src="assets/images/anny-hero.jpeg" alt="Retrato da nutricionista Anny Beatriz" width="840" height="1261" fetchpriority="high" />
+                </picture>
               </div>
             </div>
           </div>
@@ -115,7 +174,10 @@
             <div class="blob-decor"></div>
             <div class="blob-frame">
               <div class="portrait">
-                <img src="assets/images/anny-about.jpeg" alt="Anny Beatriz, Nutricionista" />
+                <picture>
+                  <source srcset="assets/images/anny-about.webp" type="image/webp" />
+                  <img src="assets/images/anny-about.jpeg" alt="Foto da nutricionista Anny Beatriz" width="840" height="1261" loading="lazy" decoding="async" />
+                </picture>
               </div>
             </div>
           </div>
@@ -203,7 +265,7 @@
         </div>
       </section>
 
-      <section class="servicos">
+      <section class="servicos" id="servicos">
         <div class="container">
           <span class="eyebrow reveal">Como posso ajudar</span>
           <h2 class="reveal">Um cuidado feito para a sua vida real.</h2>
@@ -341,7 +403,10 @@
       <div class="container">
         <div class="footer-brand">
           <a href="#inicio" class="logo">
-            <img src="./assets/icons/logo-nutri.png" alt="Anny Beatriz Nutricionista" />
+            <picture>
+              <source srcset="./assets/icons/logo-nutri.webp" type="image/webp" />
+              <img src="./assets/icons/logo-nutri.png" alt="Anny Beatriz Nutricionista" width="110" height="73" loading="lazy" decoding="async" />
+            </picture>
           </a>
           <p>Cuidar da alimentação sem deixar de aproveitar a vida.</p>
         </div>
@@ -352,7 +417,7 @@
               <a href="https://wa.me/5587988456363?text=Oi%2C%20gostaria%20de%20saber%20como%20funciona%3F" target="_blank" rel="noopener noreferrer">WhatsApp</a>
             </li>
             <li>
-              <a href="https://www.instagram.com/annybeatriz.nutri?igsh=dTU2ZzMwN28ybzZx&utm_source=qr" target="_blank" rel="noopener noreferrer">Instagram</a>
+              <a href="https://www.instagram.com/annybeatriz.nutri/" target="_blank" rel="noopener noreferrer">Instagram</a>
             </li>
             <li><a href="mailto:anny.nutricionista23@gmail.com">E-mail</a></li>
           </ul>

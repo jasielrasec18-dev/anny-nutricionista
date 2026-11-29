@@ -14,7 +14,7 @@ Uma landing page moderna, elegante e totalmente responsiva desenvolvida para a n
 - **Header Dinâmico**: Barra de navegação com desfoque (*glassmorphism*) e indicação visual (`.scrolled`) ao rolar a página.
 - **Navegação Suave (*Smooth Scroll*)**: Rolagem com compensação para o topo fixo (`scroll-padding-top`).
 - **Navegação Direta para Contato**: Botões de CTA (*Call to Action*) integrados com direcionamento para **WhatsApp** (mensagem pré-preenchida), **E-mail** e **Instagram**.
-- **SEO & Compartilhamento Social**: Meta tags completas de `description`, `keywords`, `canonical`, **Open Graph** e **Twitter Card**, com imagem de compartilhamento (`og-image.png`) dedicada.
+- **SEO & Compartilhamento Social**: Meta tags completas de `description`, `keywords`, `canonical`, **Open Graph** e **Twitter Card**, com imagem de compartilhamento (`og-image.jpg`, 1200×630) dedicada, dados estruturados (JSON-LD), `sitemap.xml` e `robots.txt`.
 - **Identidade Visual Completa**: Favicon próprio e logo aplicados no header, no menu mobile e no rodapé.
 - **Domínio Próprio**: Publicado via GitHub Pages com domínio customizado (`CNAME`).
 - **Credibilidade Profissional**: Registro do CRN exibido no rodapé, reforçando a confiança no atendimento.
@@ -45,17 +45,21 @@ O projeto foi desenvolvido de forma 100% nativa (Vanilla Web), sem a necessidade
 ├── assets/
 │   ├── icons/
 │   │   ├── favicon.png          # Ícone da aba do navegador
-│   │   └── logo-nutri.png       # Logo principal
+│   │   ├── logo-nutri.png       # Logo principal (fallback)
+│   │   └── logo-nutri.webp      # Logo principal (WebP)
 │   ├── images/
-│   │   ├── anny-hero.jpeg       # Foto de exibição da seção principal
-│   │   └── anny-about.jpeg      # Foto da seção "Sobre mim"
-│   └── og-image.png             # Imagem de pré-visualização (Open Graph / Twitter Card)
+│   │   ├── anny-hero.jpeg/.webp # Foto de exibição da seção principal
+│   │   └── anny-about.jpeg/.webp# Foto da seção "Sobre mim"
+│   └── og-image.jpg             # Imagem de pré-visualização (Open Graph / Twitter Card)
 ├── css/
 │   └── style.css                # Estilos globais e componentes
 ├── js/
 │   └── script.js                # Lógica de animação, menu e header
+├── 404.html                     # Página de erro (usada automaticamente pelo GitHub Pages)
 ├── CNAME                        # Configuração do domínio próprio (GitHub Pages)
 ├── index.html                   # Estrutura principal da aplicação
+├── robots.txt                   # Regras para buscadores
+├── sitemap.xml                  # Mapa do site para o Google Search Console
 └── README.md                    # Documentação do projeto
 ```
 
